@@ -1,0 +1,9 @@
+# 自分のパソコンだけの設定（共有しない）
+settings.local.md
+# 配るために作ったZIP（Driveに置く。ここには入れない）
+dist/
+*.zip
+# お客様のDM・書き出しデータ（入れない）
+private/
+dm.json
+__pycache__/
