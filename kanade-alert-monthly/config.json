@@ -1,0 +1,11 @@
+{
+  "client_name": "Play First（鈴木様）",
+  "sheet_url": "https://docs.google.com/spreadsheets/d/1M9bNhH3f8UUH2h8EyAhJUWoL1QYmXJUk9m7vi3WRDx4/edit",
+  "accounts": [
+    {"platform": "Instagram", "account": "tcg_shop_kanade", "notify_to": ""},
+    {"platform": "Facebook", "account": "Tcgshop-kanade", "notify_to": ""}
+  ],
+  "run_day": 1,
+  "run_time": "09:00",
+  "dormant_days": 30
+}
