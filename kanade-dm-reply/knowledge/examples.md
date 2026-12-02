@@ -116,7 +116,6 @@ Please wait while I prepare a quote.
 ## A5 支払い方法
 
 ```
-The minimum order quantity is 10 boxes.
 We accept PayPal as a payment method.
 However, a 5% processing fee applies.
 Therefore, we recommend paying via Wise.
