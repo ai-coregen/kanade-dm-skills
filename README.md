@@ -6,9 +6,9 @@ Play First（Instagram tcg_shop_kanade／Facebookページ Tcgshop-kanade）のD
 
 | フォルダ・ファイル | 何をするか | 使う人 | 今の版 |
 |---|---|---|---|
-| `kanade-dm-reply/` | 届いたDMに返信案を作り、送ったあとDM対応表に記録する | DM担当者（Claude Code） | v0.17 |
+| `kanade-dm-reply/` | 届いたDMに返信案を作り、送ったあとDM対応表に記録する | DM担当者（Claude Code） | v0.18 |
 | `kanade-alert-daily/` `kanade-alert-quote7/` `kanade-alert-monthly/` | 未返信・見積の追いかけ・休眠のお客様を知らせる | DM担当者のMuse | v1.5 |
-| `kanade-suzuki-daily/` | 鈴木さんの確認待ちを知らせ、鈴木さんの対応を表に書く | 鈴木さんのMuse | v1.1 |
+| `kanade-suzuki-daily/` | 鈴木さんの確認待ちを知らせ、鈴木さんの対応を表に書く | 鈴木さんのMuse | v1.2 |
 | `kanade-alert-README.md` `kanade-alert-START_HERE.md` `kanade-suzuki-README.md` | Museに入れるときの使い方 | 入れる人 | — |
 | `tools/build_zip.py` | Museなどに渡すZIPを作る | マージする人 | — |
 | `docs/instagram-export-import.md` `tools/find_deleted_accounts.py` | InstagramのDM履歴（書き出し）をDM対応表に取り込む手順と、削除・停止されたアカウントを洗い出す道具 | 取り込む人 | — |
