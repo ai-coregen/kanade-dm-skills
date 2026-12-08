@@ -11,6 +11,7 @@ Play First（Instagram tcg_shop_kanade／Facebookページ Tcgshop-kanade）のD
 | `kanade-suzuki-daily/` | 鈴木さんの確認待ちを知らせ、鈴木さんの対応を表に書く | 鈴木さんのMuse | v1.1 |
 | `kanade-alert-README.md` `kanade-alert-START_HERE.md` `kanade-suzuki-README.md` | Museに入れるときの使い方 | 入れる人 | — |
 | `tools/build_zip.py` | Museなどに渡すZIPを作る | マージする人 | — |
+| `docs/instagram-export-import.md` `tools/find_deleted_accounts.py` | InstagramのDM履歴（書き出し）をDM対応表に取り込む手順と、削除・停止されたアカウントを洗い出す道具 | 取り込む人 | — |
 
 版の番号は `VERSIONS.json`、変更の記録は `CHANGELOG.md`。
 
