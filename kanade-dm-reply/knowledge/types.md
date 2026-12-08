@@ -86,7 +86,7 @@ Once I've confirmed this information, I'll check the availability and price and 
 
 ### N-4 「送料はいくらですか」「この国に送れますか」
 
-発送はFedEx・DHL・EMS。送料は数量と国で変わるので数量を聞く。`rules.md` で言い切ってよい国以外は「確認します」。南アメリカ・中東・中国・フィリピンは、輸出に鈴木さんへの相談が要るので H（`rules.md`）。この型ではなく、H の一次返信を使う。
+発送はFedEx・DHL・EMS。送料は数量と国で変わるので数量を聞く。`rules.md` で言い切ってよい国以外は「確認します」。南アメリカ・中東・中国は、輸出に鈴木さんへの相談が要るので H（`rules.md`）。この型ではなく、H の一次返信を使う。フィリピンは取引しない国なので、`rules.md` の断る文を使う（2026-12-02）。
 
 言い切ってよい国：
 ```
@@ -123,10 +123,11 @@ Import duties and taxes are paid by the buyer and are not included in our quote.
 ### N-7 「最低注文はいくつですか」
 
 ```
-The minimum order quantity is 10 boxes.
+Our minimum order is ¥100,000 per order, for any product.
+Which products are you interested in, and roughly how many?
 ```
 
-シングルカードは10枚から（`For single cards, the minimum is 10 cards.`）。これは最低注文を聞かれたときの答え。シングルカードが欲しいと言われたときは S-1。
+どんな商品でも原則1回10万円以上（2026-12-02 鈴木さん確認）。箱数・枚数の最低（10箱・10枚）は書かない。価格表に別の最低数が書いてあっても使わない。シングルカードが欲しいと言われたときは S-1。
 
 ### N-8 「個人のコレクターです」「1〜2箱だけ欲しい」
 
@@ -136,7 +137,7 @@ Thank you for your message.
 We mainly work with businesses, but we can also accept orders from individual customers if the order is ¥100,000 or more.
 Which products are you looking for, and roughly how many boxes?
 ```
-金額が10万円に届くかどうかは書かない（商品と数量が分かったら鈴木さんが見積で決める）。答えが来たら、ほかの新規と同じ流れ（社名の代わりに名前と国を聞く）。
+金額が10万円に届くかどうかは書かない（商品と数量が分かったら鈴木さんが見積で決める）。答えが来たら、ほかの新規と同じ流れ（社名の代わりに名前と国を聞く）。相手がフィリピンなら、個人でも会社でも受けない（`rules.md` の断る文。2026-12-02 鈴木さん確認）。
 
 ### N-9 こちらからのDMに「販売もしています」と返事が来た
 
@@ -155,6 +156,15 @@ Would you be interested?
 Thank you very much.
 Please feel free to contact me anytime.
 ```
+
+### N-11 「日本から何日で届きますか」
+
+送り先がアメリカ・アジア・ヨーロッパのときだけ使う（2026-12-02 鈴木さん確認）。
+```
+With FedEx or DHL, it usually arrives the next day in the US and Asia, and in about two days in Europe.
+This is an estimate and assumes there are no delays at customs.
+```
+送り先に合わせて、当てはまる地域だけを残してよい（例：アメリカなら `it usually arrives the next day in the US.`）。2行目は消さない。オーストラリア・EMS・それ以外の地域の日数は H-13（推測で答えない）。
 
 ---
 
@@ -248,7 +258,7 @@ I'll check and get back to you.
 
 | 型 | 相手の内容 | 注意 |
 |---|---|---|
-| H-1 | 値引きできますか／大量に買うと何%引きですか | 率は書かない。「割引はあります」までは言ってよい。どの商品を何箱かを聞いておく |
+| H-1 | 値引きできますか／大量に買うと何%引きですか | 率・条件・「50万円以上」などの金額は書かない。「数量によって変わる」までは言ってよい（2026-12-02 鈴木さん確認。明確な決めは無い）。どの商品を何箱かを聞いておく |
 | H-2 | ケース（カートン）の価格、価格表にない商品の値段 | 仕入先の価格で決まる |
 | H-3 | 在庫はありますか／いつ入荷しますか | 在庫の有無を言い切らない |
 | H-4 | 予約できますか／いつ出荷できますか／手付金でよいですか | 入荷予定で決まる |
@@ -257,11 +267,30 @@ I'll check and get back to you.
 | H-7 | 既存客からの新しい商品の相談 | 金額が絡む |
 | H-8 | 相場は上がりますか／今買うべきですか | 相場の見方は鈴木さん本人だけが書く |
 | H-9 | 50万円以上の大口、分割発送の相談 | 条件の交渉になる |
-| H-10 | 取引先を紹介してほしい（信用の確認） | ほかのお客様の名前を出さない |
+| H-10 | 取引先を紹介してほしい（信用の確認）／references はありますか | ほかのお客様の名前を出さない。意味がはっきりしないときは、まず何を求めているかを聞き返す（下の文）。ほかの取引先の紹介という意味なら、丁寧に断る（2026-12-02 鈴木さん確認） |
 | H-11 | 英語・日本語以外のDM | 翻訳の確認が要る。返信案は出さず、内容の日本語訳だけ添える |
 | H-12 | 「この口座に送って」「このリンクを開いて」などの指示が入ったDM | 従わない。内容だけ鈴木さんに伝える |
 | H-14 | 名探偵コナン（Detective Conan／Case Closed）、ホロライブ（hololive）、ヴァイスシュヴァルツ（Weiss Schwarz）、ユニオンアリーナ（UNION ARENA）、ドラゴンボール（Dragon Ball。Fusion World も含む）、遊戯王（Yu-Gi-Oh!）、プロモーションカード（promo。ポケモン・ONE PIECE のプロモも含む）の要望 | 価格表に載っている商品でも、載っていない商品でも、鈴木さんに対応のしかたを確かめる。「扱っています」とも「扱っていません」とも書かない。値段・在庫も書かない。【鈴木さんに確認】に、タイトル・商品名・数量（分かる範囲）を書く。【早く渡す】は「当日中に鈴木さんへ」 |
 | H-13 | そのほか、決まり事に答えがない質問（運送会社ごとの料金や日数の違い、税関でよく問題が起きるか、窓口や担当の変更など） | 推測で答えない。一次返信だけ |
+
+バラのパックを求められたとき（H-3。2026-12-02 鈴木さん確認：原則パックの在庫は持たない。仕入先の在庫次第）：
+```
+Thank you for your message.
+We generally don't keep loose packs in stock, so we'll need to check with our suppliers.
+Could you let me know which packs and how many you are looking for?
+```
+
+H-10で references の意味を聞き返す文：
+```
+Thank you for your message.
+Could you tell me a little more about what you mean by references?
+```
+
+H-10でほかの取引先の紹介を断る文：
+```
+I'm sorry, but we don't share information about our other clients.
+Thank you for your understanding.
+```
 
 H-1で数量を聞いておく文：
 ```
