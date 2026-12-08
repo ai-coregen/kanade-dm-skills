@@ -25,7 +25,8 @@ import sys
 import zipfile
 
 DELETED_PREFIXES = ("instagramyuza", "instagramuser")
-THREAD_RE = re.compile(r"messages/inbox/([^/]+)_(\d{6,})/")
+# フォルダ名は `ユーザー名_番号`。ユーザー名が記号・絵文字だけの相手は `番号` だけになる
+THREAD_RE = re.compile(r"messages/inbox/(?:([^/]*)_)?(\d{6,})/")
 
 
 def thread_folders(src):
@@ -42,7 +43,7 @@ def thread_folders(src):
     for n in names:
         m = THREAD_RE.search(n)
         if m:
-            found[m.group(2)] = m.group(1)
+            found[m.group(2)] = m.group(1) or ""
     return found
 
 
@@ -87,17 +88,26 @@ def main():
         if len(r) <= max(c_pf, c_name, c_tid) or r[c_pf].strip() != "Instagram":
             continue
         tid = r[c_tid].strip()
-        m = re.fullmatch(r"(.*?)_?(\d{6,})", tid)
-        if not m:
+        # 1人の相手にスレッドが2つ以上あると、スペース区切りで並んでいる。1つずつ見る
+        ids = [re.fullmatch(r"(?:(.*)_)?(\d{6,})", x) for x in tid.split()]
+        ids = [m for m in ids if m]
+        if not ids:
             counts["スレッドIDなし"] += 1
             continue
-        num = m.group(2)
-        if num in deleted:
-            state = "削除・停止"
-        elif num in folders:
-            state = "ユーザー名が変わった" if folders[num] != m.group(1) else "あり"
-        else:
-            state = "書き出しに無い"
+        states = []
+        for m in ids:
+            num, name = m.group(2), m.group(1) or ""
+            if num in deleted:
+                states.append("削除・停止")
+            elif num in folders:
+                states.append("ユーザー名が変わった" if folders[num] != name else "あり")
+            else:
+                states.append("書き出しに無い")
+        # どれか1つでも残っていれば「あり」側。全部が削除・停止なら「削除・停止」
+        for state in ("あり", "ユーザー名が変わった", "削除・停止", "書き出しに無い"):
+            if state in states:
+                break
+        num = ids[states.index(state)].group(2)
         counts[state] += 1
         if state in ("削除・停止", "ユーザー名が変わった"):
             result.append([i, r[c_name], tid, state, "" if state == "削除・停止" else folders[num]])
