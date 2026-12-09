@@ -36,7 +36,16 @@ and we have been engaged in long-term B2B wholesale business with overseas clien
 
 ### N-2 「価格表をください」
 
-最初の返しは、次の3つの型を順番に使う（どの型が受注につながるかを数えるため。2026-11-17 鈴木さん・星野さんとの打ち合わせで決定）。表を読めるときは、DM記録の「型」の列で、相手を問わずいちばん新しい `N-2A`／`N-2B`／`N-2C` を見て、その次の型を使う（A→B→C→A）。表を読めないときは A を使い、【前提】にそう書く。
+**価格表を止めているとき（`settings.md` の「価格表の配布」が停止中。2026-12-04 から）は、下の A・B・C を使わず、次の文で返す。** 区分（新規・既存）に関係なく同じ。型の番号は `N-2S`（既存の相手は仕分け K、型 `N-2S`）。新規の相手で、店がまだ名乗っていなければ頭に自己紹介（N-1）を付け、1行目（Thank you for your message.）は外す。国がまだ分からないときは、最後の文を `If you let me know which products you're looking for, how many, and which country you're in, I'll give you the prices.` にする。
+```
+Thank you for your message.
+I'm sorry, our price list is currently under maintenance, so I can't share it at the moment.
+If you let me know which products you're looking for and roughly how many, I'll give you the prices.
+```
+（訳：お問い合わせありがとうございます。／申し訳ありませんが、価格表は現在メンテナンス中のため、今はお送りできません。／お探しの商品とおおよその数量を教えていただければ、価格をお伝えします。）
+相手が商品を挙げてきたら、価格表で確かめられる商品は P-1 で価格表の値を返す。価格表に無い商品・ケースは鈴木さん（H-2・H-3）。【早く渡す】は「当日中に鈴木さんへ」。
+
+価格表を送ってよいとき（「通常」）の最初の返しは、次の3つの型を順番に使う（どの型が受注につながるかを数えるため。2026-11-17 鈴木さん・星野さんとの打ち合わせで決定）。表を読めるときは、DM記録の「型」の列で、相手を問わずいちばん新しい `N-2A`／`N-2B`／`N-2C` を見て、その次の型を使う（A→B→C→A）。表を読めないときは A を使い、【前提】にそう書く。
 
 **どの型でも、価格表は必ず送る**（スルーしない）。A と C は、相手の返事が来たら（来なければ翌日）「価格表を送る」の文を送る。
 
@@ -82,7 +91,7 @@ I'll check the availability and price and get back to you.
 Could you please tell me your company name and country?
 Once I've confirmed this information, I'll check the availability and price and get back to you.
 ```
-その後の回答は鈴木さん（H-2、H-3）。商品を名指ししているので【早く渡す】に書く。
+社名と国が分かったあと、価格表で確かめられる商品は P-1 で返す。それ以外の回答は鈴木さん（H-2、H-3）。商品を名指ししているので【早く渡す】に書く。
 
 ### N-4 「送料はいくらですか」「この国に送れますか」
 
@@ -259,7 +268,7 @@ I'll check and get back to you.
 | 型 | 相手の内容 | 注意 |
 |---|---|---|
 | H-1 | 値引きできますか／大量に買うと何%引きですか | 率・条件・「50万円以上」などの金額は書かない。「数量によって変わる」までは言ってよい（2026-12-02 鈴木さん確認。明確な決めは無い）。どの商品を何箱かを聞いておく |
-| H-2 | ケース（カートン）の価格、価格表にない商品の値段 | 仕入先の価格で決まる |
+| H-2 | ケース（カートン）の価格、価格表にない商品の値段（価格表で確かめられる商品は P-1） | 仕入先の価格で決まる |
 | H-3 | 在庫はありますか／いつ入荷しますか | 在庫の有無を言い切らない |
 | H-4 | 予約できますか／いつ出荷できますか／手付金でよいですか | 入荷予定で決まる |
 | H-5 | 届かない／壊れていた／返金してほしい／税関で止まった | お詫びと「確認します」だけ |
@@ -351,78 +360,187 @@ In the meantime, [alternative] is available.
 Would that work for your shop?
 ```
 
-### F-5 休眠のお客様へ新弾の案内（F-5A・F-5B・F-5C）
+### F-5 休眠のお客様への提案DM（購入実績ありA・ありB・なしA・なしB。2026-12-09 から）
 
-対象は、区分が既存（取引なし・取引あり）で、30日以上やり取りがない相手。購入したことがあるかどうかは問わない。送ったら仕分けは `案内（休眠）`、型は使った型の番号（`F-5A`／`F-5B`／`F-5C`）。どの型が返事や受注につながるかを数えるので、必ずどれか1つに決める。
+出どころは「DM返信パターン集（261209改訂版）」（Googleドキュメント `1lH05e5KAB0DAoec7muvZfPu7Gt6bcX1SNjEpJj5nCvQ`）。文面を変えるときは、このドキュメントを読んで、ここを書き直す。
+
+対象は、区分が既存（取引なし・取引あり）で、30日以上やり取りがない相手。購入実績の有無で2つに分け、それぞれA・Bの2案を同じ時期に送り分けて比べる（AB比較）。送ったら仕分けは `案内（休眠）`、型は使った型の名前（`購入実績ありA`／`購入実績ありB`／`購入実績なしA`／`購入実績なしB`）をそのまま J 列に書く。どの型が返信→見積→受注につながるかを数えるので、必ずどれか1つに決める。
+
+**旧区分（F-5A・F-5B・F-5C）について：** 2026-12-08 までに送った分は、DM記録の J 型が `F-5A`／`F-5B`／`F-5C` のまま。書き換えない。2026-12-09 からは、この4つの型だけを使い、F-5A・F-5B・F-5C では作らない（旧版の文面は、GitHub の kanade-dm-skills の履歴にある v0.20 までの types.md を見る）。
 
 | 型 | 中身 | 使う相手 |
 |---|---|---|
-| F-5A | 価格を見せる（鈴木さん案） | 区分が `既存（取引なし）` |
-| F-5B | 「購入いただいた方だけに」と伝える | 区分が `既存（取引あり）` **だけ** |
-| F-5C | 「やり取りのあった方だけに」と伝える | 区分が `既存（取引なし）` |
+| 購入実績ありA | 価格を見せる。購入者限定の新弾価格 | 区分が `既存（取引あり）` |
+| 購入実績ありB | 価格なし。前回の購入にふれて売れ行きを聞く | 区分が `既存（取引あり）` |
+| 購入実績なしA | 価格を見せる＋実績の数字・追跡番号＋関税も気軽に聞いてもらう | 区分が `既存（取引なし）` |
+| 購入実績なしB | 価格なし。注文の流れを見せて安心してもらう | 区分が `既存（取引なし）` |
 
-- `既存（取引あり）` の相手には F-5B を使う
-- `既存（取引なし）` の相手には F-5A か F-5C を、決まりなく（ランダムに）使う。選び方：返信案を作るときの時刻の「分」が偶数なら F-5A、奇数なら F-5C。使う人が型を指定したら、そのとおりにする
-- **休眠かどうかは、作るときの顧客カードの N 最終で決める。** N 最終が今日から30日以上前でなければ（30日以内にやり取りがあれば）、案内は作らず「休眠ではありません（最後のやり取り：YYYY-MM-DD）」と伝える。使う人が「それでも作って」と言ったときだけ作り、【前提】にそう書く（記録の仕分けは `案内（新商品）`、型は使った型の番号）
-- `[Name]` は、これまで名前で呼びかけたことがある相手にだけ入れる（上の「`[Name]` の入れ方」）。入れるときは表示名をそのまま入れる（店の名前なら店の名前のまま。縮めたり、人の名前を推測したりしない）
-- 【仕分け】に `案内 F-5A` のように書き、【前提】に、なぜその型にしたか（区分と、A・C の選び方）を1行書く
-- この3つは長い文なので、「1通は1〜5文」の決まりは当てはめない。文は縮めない
+- 購入実績の有無は、顧客カードの E 区分で決める（`既存（取引あり）`＝あり、`既存（取引なし）`＝なし）
+- A か B かは、過去のDM履歴で決める（2026-12-09 堤さん指示。購入実績あり・なしとも同じ）：
+  - **相手から特定の商品についての問い合わせがあった → A**
+  - **特定の商品についてのやり取りが無い → B**
+  - 確かめ方：DM記録のその相手の行を全部読む（10通で止めない）。あわせて顧客カードの R 話題の商品を見る
+  - 「特定の商品」は、弾・商品の名前やコード（例：Aura Seeker、OP-18、151、Mega Dream）、カード名、商品の画像を指して聞いたもの。「ポケモンのBOXはある？」のようにタイトルだけ、「価格表ください」「何がある？」のような一般的な問い合わせは、特定の商品に数えない
+  - 数えるのは相手が書いた文だけ。こちらから案内・おすすめで出しただけの商品は数えない
+  - 【前提】に、どのやり取り（日付と商品名）を見てAにしたか、またはやり取りが無いのでBにしたかを1行書く
+  - 使う人が型を指定したら、そのとおりにする
+- **休眠かどうかは、作るときの顧客カードの N 最終で決める。** N 最終が今日から30日以上前でなければ（30日以内にやり取りがあれば）、案内は作らず「休眠ではありません（最後のやり取り：YYYY-MM-DD）」と伝える。使う人が「それでも作って」と言ったときだけ作り、【前提】にそう書く（記録の仕分けは `案内（新商品）`、型は使った型の名前）
+- `[Name]` は、これまで名前で呼びかけたことがある相手にだけ入れる（上の「`[Name]` の入れ方」）。入れるときは表示名をそのまま入れる。入れないときは `Hi [Name], it's been a while 😊` を `Hi, it's been a while 😊` にする
+- 【仕分け】に `案内 購入実績なしA` のように書き、【前提】に、なぜその型にしたか（区分と、A・B を決めたやり取り）を1行書く
+- 4つとも長い文なので、「1通は1〜5文」の決まりは当てはめない。文は縮めない・足さない（AB比較のため、型の文から変えるのは `[ ]` と `¥●` だけ）。空行も型のとおりに入れる
+- 【日本語訳】は、下の各型の「訳」をそのまま使う（ドキュメントの日本語の文面）
+- 共通の決まり（ドキュメントより）：裏付けのない主張（「他店より安い」など）を足さない／質問は1つまで（購入実績なしAは質問なし）／「見積もりだけの確認でも大丈夫です」のような出口の文を足さない／自分のことを「店」と言わない
+- 休眠の相手への「おすすめ」（`rules.md`）の2文は、この4つの型には足さない（商品は型で決まっているため）
 
-**商品の入れ方（毎回、価格表から入れる）**
+**商品と価格の入れ方**
 
-- `settings.md` の「おすすめを読む価格表」の「POKÉMON」タブと「ONE PIECE」タブを読み、I 列 Recommendation が `HIGHLY RECOMMENDED` の行の B 列 Product を使う（選び方は `rules.md` の「おすすめ」）。ONE PIECE から1つ、ポケモンから1つを入れる。片方に無ければ、ある方だけで文を作る。1つに絞るときは、A 列 Code が入っている弾のBOXのうち、N 列 Shipping Date が入っている行がある商品を先に選ぶ。それも同じなら、表でいちばん下にある（新しい）商品。雑誌・デッキ・カードセット・プロモと書いてある行は使わない
-- 発売日は価格表に無い。`[発売日]` のまま残し（前後の `was released on`／`is scheduled to be released on` は型のまま）、【前提】に「発売日は人が入れる（価格表に無い）」と書く。使う人か鈴木さんが発売日を言ったときは、それを入れる。発売済みなら `was released on`、これからなら `is scheduled to be released on`
-- F-5A の価格の行は、価格を並べる商品（`HIGHLY RECOMMENDED` のBOXのうち、N 列 Shipping Date が入っている行がある商品。無ければポケモンのBOX）の、E 列 Current JPY を写す。写すのは Recommendation が `HIGHLY RECOMMENDED` の行だけ（同じ商品でも、空欄の行は写さない）。Shipping Date がすべて今日以前なら、上の文は `Here are the prices for [商品名] (BOX):` にする。Shipping Date が入っている行は1行ずつ `Ships [月日]: ¥[金額]`（多くても3行。発送日が古い順）。Shipping Date が無ければ `¥[金額] per box` の1行にし、その上の文は `Here is the current price for [商品名] (BOX):` にする
-- **金額を書いてよいのは F-5A のこの行だけ**（価格表の今日の値をそのまま写す。計算・値引き・外貨への換算はしない）。【前提】に「価格は価格表の YYYY-MM-DD の値。送る前に価格表と見比べてください」と書く
-- 価格表を読めないときは、`[ ]` のまま残し、【前提】に「価格表を読めなかった。Recommendation が HIGHLY RECOMMENDED の商品と価格を入れてください」と書く
+- 商品は型に書いてあるものを使う（ドキュメントで決めたもの。価格表の HIGHLY RECOMMENDED から選び直さない）。ドキュメントの商品が変わったら、ここも書き直す
+- `¥●` は、`settings.md` の「おすすめを読む価格表」を**案を作るたびに読み直し**、その商品の C 列 condition が `Box` の行の E 列 Current JPY を写す（計算・値引き・外貨への換算はしない）。読む行：
+  - 「The Dominance of God [OP-18]」… 「ONE PIECE」タブの `【OP-18】The Dominance of God`（Box の行。Case の行は使わない）
+  - 「Aura Seeker」… 「POKÉMON」タブの `Aura Seeker`
+  - 「30th Celebration」… 「POKÉMON」タブの `30th Celebration`（A 列 Code が `m6a` の行。FUTURISTIC BOX・Deck Set・Card Set の行は使わない）
+  - 「Magazine Heroines 021」… 「ONE PIECE」タブの `ONE PIECE Magazine Heroines 021`（`【Promotional only】` の行は使わない）
+- **金額を書いてよいのは、購入実績ありA と 購入実績なしA の `¥●` だけ。** 【前提】に「価格は価格表の YYYY-MM-DD HH:MM に読んだ値。送る前に価格表と見比べてください」と書く。日本時間11:00より前に作る案は「価格表の更新（毎日11:00まで）の前の値かもしれない」とも書く
+- 価格表を読めない・その商品の行が見つからないときは、`¥●` のまま残し、【前提】に「価格表を読めなかった（または○○の行が無い）。価格を入れてください」と書く
+- 購入実績ありB・なしB には金額を書かない
 
-### F-5A 価格を見せる（鈴木さん案）
+**`[ ]` の入れ方**
 
-```
-Hi [Name], it's been a while 😊 How have you been? ✨
-Are you still dealing in trading cards?
-I'm writing to introduce some new releases.
-ONE PIECE Card Game "[ONE PIECEの商品名]" [コード] was released on [発売日],
-and Pokémon "[ポケモンの商品名]" is scheduled to be released on [発売日].
-Here are the pre-order prices for [価格を並べる商品] (BOX):
-Ships [月日]: ¥[金額]
-Ships [月日]: ¥[金額]
-Ships [月日]: ¥[金額]
-If you're planning to stock up, just send me a DM with the quantity you'd like.
-I'll give you a quote including shipping.
-Of course, I can also offer products other than the above, as well as single cards (PSA and bulk).
-I have many titles in stock besides Pokémon and ONE PIECE.
-What is the one product you're looking for most right now?
-```
+- `[previously purchased product]`（購入実績ありB）：その相手が前に買った商品。顧客カードの R 話題の商品・V 最後の購入日と、DM記録（その相手の行を、V 最後の購入日のころまでさかのぼって読む）から、買った商品を確かめて入れる。2つ以上なら、いちばん新しい購入のものを1つ（同じ注文の中なら `A and B`）。商品名は価格表かDMに出た名前のまま。確かめられないときは `[previously purchased product]` のまま残し、【前提】に「前回購入した商品を確かめられなかった。入れてください」と書く
+- `[One personal line]`（購入実績なしA・なしB）：前のやり取りで相手が特定の商品について聞いていた・話題にしていたときに、それにふれる1文を書く（例：`You asked about Mega Dream before, so I thought you might be interested.` ／訳：以前 Mega Dream についてお問い合わせいただいていたので、ご案内しました。）。金額・在庫・発売日は書かない。書くことが無ければ、**行ごと消す**（空行も残さない）。書いたときは【前提】にどのやり取りから取ったかを書く
 
-### F-5B 購入実績のあるお客様（区分が既存（取引あり）の相手だけ）
+### 購入実績ありA（価格提示あり）
 
 ```
 Hi [Name], it's been a while 😊
-Thank you for your purchase before ✨
-I'm sending this message only to customers who have purchased from us before.
-ONE PIECE Card Game "[ONE PIECEの商品名]" [コード] was released on [発売日],
-and Pokémon "[ポケモンの商品名]" is scheduled to be released on [発売日].
-If you're interested, please reply.
-I also have boxes and cards from other titles (including PSA 10s and AR bulk), so feel free to message me anytime.
-Is there anything you're looking for for your next restock?
+This is a special note for our past customers, with prices for last month's new releases ✨
+
+・ONE PIECE "The Dominance of God" [OP-18]: ¥● per box
+・Pokémon "Aura Seeker": ¥● per box
+
+If you tell me how many boxes you'd like, I'll send you a quote including shipping. If you have any other questions, feel free to let me know.
+We also carry boxes from other titles, PSA 10s, and AR bulk.
+Is there anything you're looking for in your next restock?
+```
+訳：
+```
+[名前]さん、お久しぶりです😊
+以前ご購入いただいた方限定で、先月発売の新弾の
+価格をご案内します✨
+
+・ワンピース「神の支配【OP-18】」1箱●円
+・ポケモン「ハドウシーカー」1箱●円
+
+ご希望の箱数を教えていただければ、送料込みのお見積もりをお送りします。
+その他、ご質問等もお気軽にご連絡ください。
+
+ほかにも、他のタイトルのBOXやPSA10・ARバルクを取り揃えております。
+次の仕入れで探している商品はございますか？
 ```
 
-### F-5C 購入実績はなく、やり取りのみのお客様
+### 購入実績ありB（価格提示なし。前回の購入・補充に寄せる）
 
 ```
-Hi [Name], it's been a while 😊 How have you been? ✨
-I'm sending this message only to customers I've been in touch with before, to let you know about new releases.
-ONE PIECE Card Game "[ONE PIECEの商品名]" [コード] was released on [発売日],
-and Pokémon "[ポケモンの商品名]" is scheduled to be released on [発売日].
-If you're interested, please reply.
-I also have boxes and cards from other titles (including PSA 10s and AR bulk), so feel free to message me anytime.
-Is there anything you're looking for for your next restock?
+Hi [Name], it's been a while 😊
+Thank you for your purchase of [previously purchased product] last time.
+How has it been selling since then?
+
+I'm reaching out in case it helps with restocking or adding more.
+Right now, Pokémon "30th Celebration" and ONE PIECE "Magazine Heroines 021" are at good prices.
+
+If you're interested at all, please feel free to reach out.
+```
+訳：
+```
+[名前]さん、お久しぶりです😊
+以前は[前回購入した商品]をご購入いただき、ありがとうございました。
+その後、売れ行きはいかがですか？
+
+補充や追加のご参考になればと思い、ご連絡しました。
+いま、ポケモンカード「30th Celebration」とONE PIECE「Magazine Heroines 021」がお求めやすくなっております。
+
+もし少しでもご興味があれば連絡ください。
 ```
 
-案内の文にある「シングルカード（PSA・バルク）」「ほかのタイトル」は、そのまま送る。相手から返事が来たら、シングルカードの要望は S-1、ほかのタイトル・プロモの要望は H-14 で返す。
+### 購入実績なしA（価格提示あり＋実績）
+
+2026-12-09 に最後の文を直した（堤さんがドキュメントを編集）。見積に「関税の目安」を入れる約束はせず、関税は「気軽に聞いてください」と問い合わせを促す形にした。見積は送料と関税を別にして鈴木さんが作る決まりのまま。関税を聞かれたら、下の「返事が来たら」のとおり N-6 で返し、目安の金額や率は鈴木さんに回す。
+
+```
+Hi [Name], it's been a while 😊
+These two popular products are at good prices right now, so I wanted to let you know:
+・Pokémon "30th Celebration": ¥● per box
+・ONE PIECE "Magazine Heroines 021": ¥●
+[One personal line]
+
+I've been running this for 3 years, and I've shipped Pokémon and ONE PIECE cards over 1,300 times to 15 countries and regions so far, all with tracking.
+If you tell me which product you'd like and your country, I'll send you a quote right away, including shipping. Please feel free to ask about import duties or anything else you may be unsure about.
+```
+訳：
+```
+[名前]さん、お久しぶりです😊
+
+いま、下記の2つの人気商品がお求めやすい価格になっているので、ご案内します。
+・ポケモン「30th Celebration」1箱●円
+・ONE PIECE「Magazine Heroines 021」●円
+[ひとこと]
+
+私は運営を始めて3年、これまでに15の国・地域へ1,300回以上、ポケモンカードやワンピースカード等を発送してきました。すべて追跡番号付きでお送りしています。
+
+ご希望の商品とお店のある国を教えていただければ、送料も含めて、すぐにお見積もりをお送りします。また関税やその他、ご不明な点などお気軽にお問合せ下さい。
+```
+
+### 購入実績なしB（価格提示なし。取引の進め方・安心を前に出す）
+
+締めは、国・数量を最初から聞くと営業感が出るため、探している商品を聞く形にしてある（変えない）。
+```
+Hi [Name], it's been a while 😊
+[One personal line]
+Pokémon "30th Celebration" and ONE PIECE "Magazine Heroines 021" are at good prices right now, so I wanted to let you know.
+
+I've been running this for 3 years, and I've shipped Pokémon and ONE PIECE cards over 1,300 times to 15 countries and regions so far.
+Here's how ordering works: quote (with the total including shipping) → invoice → payment → shipment (with tracking). You can decide after you see the total.
+
+Is there anything you're looking for?
+```
+訳：
+```
+[名前]さん、お久しぶりです😊
+[ひとこと]
+いま、ポケモンカード「30th Celebration」とONE PIECE「Magazine Heroines 021」がお求めやすくなっておりますので、ご案内させてください。
+
+私は運営を始めて3年、これまでに15の国・地域へ1,300回以上、ポケモンカードやワンピースカード等を発送してきました。
+ご注文は、お見積もり（送料込みの総額）→ご請求書→お支払い→発送（追跡番号付き）の流れです。総額を確認してからご判断いただけます。
+
+何かお探しの商品はございますか？
+```
+
+**返事が来たら：** 「ほかのタイトル」の要望は H-14、シングルカード（PSA など）の要望は S-1、価格表で確かめられる商品の値段は P-1、箱数・商品・国が分かった見積の依頼は、ふだんの見積の流れ（`rules.md` の「価格表・見積」）で返す。関税について聞かれたら N-6 で返し、目安の金額や率を聞かれたら書かずに鈴木さんに回す（H）。
 
 休眠ではない相手に新商品を案内したときは、仕分けは `案内（新商品）`（型は `型なし`）。
+
+---
+
+## P 価格表にある商品の値段（区分に関係なく使う型。2026-12-08 堤さん確認）
+
+### P-1 「この商品はいくらですか」（価格表で確かめられる商品）
+
+`rules.md` の「価格表・見積」のとおり、`settings.md` の「おすすめを読む価格表」の E 列 Current JPY を写す。商品名は価格表の B 列 Product のとおりに書く。
+```
+Thank you for your message.
+Here is the current price for [商品名] (BOX):
+¥[金額] per box
+Prices change daily depending on the market.
+How many boxes are you looking for? I'll give you a quote including shipping.
+```
+（訳：ご連絡ありがとうございます。／[商品名]（BOX）の現在の価格はこちらです：／1箱 ¥[金額]／価格は相場によって日々変わります。／何箱お探しですか？送料込みでお見積もりします。）
+
+- 商品が2つ以上なら、3行目を `- [商品名]: ¥[金額] per box` の行に分けて並べる（多くても5行）。2行目は `Here are the current prices (BOX):`
+- 相手の国が分かっていれば、最後の文を `... including shipping to [国名].` にしてよい
+- 商品名が二通り以上に取れるときは、2行目の商品名をはっきり書き（例：`the Pokémon 30th Celebration booster box (Japanese)`）、3行目のあとに `If you meant a different [シリーズ名] product, please let me know.` を足す
+- 新規・新規扱いで、店がまだ名乗っていなければ頭に自己紹介（N-1）を付け、1行目は外す。社名と国がまだ分からなければ、最後の文の前に `Could you also tell me your company name and country?` を足す
+- 1通に価格表に無い商品やケースが混ざるときは、P-1 の行のあとに `For [商品名], let me check and get back to you.` を足し、仕分けは H、型は H-2（鈴木さんに確認）
+- 仕分けは、区分が新規・新規扱いなら `N`、既存なら `K`。型は `P-1`。商品を名指しした値段の相談なので【早く渡す】は「当日中に鈴木さんへ」
 
 ---
 
