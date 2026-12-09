@@ -28,13 +28,13 @@ https://docs.google.com/spreadsheets/d/1M9bNhH3f8UUH2h8EyAhJUWoL1QYmXJUk9m7vi3WR
 
 https://docs.google.com/spreadsheets/d/1ETVWftkDtOsi6QWjchG3VvTzeLf6kV12efx7k4JMaGQ/edit
 
-休眠の相手へのおすすめ（Recommendation が HIGHLY RECOMMENDED の商品）と、F-5A に入れる価格を、ここから読む。読むのは「POKÉMON」タブと「ONE PIECE」タブ（見出しは9行目。B Product、C condition、E Current JPY、I Recommendation、N Shipping Date）。**このURLは返信案に書かない。** 上の「価格表のURL」（お客様に送る用）とは別に扱う。
+休眠の相手へのおすすめ（Recommendation が HIGHLY RECOMMENDED の商品）と、休眠のお客様への提案DM（購入実績ありA・購入実績なしA）に入れる価格を、ここから読む。読むのは「POKÉMON」タブと「ONE PIECE」タブ（見出しは9行目。B Product、C condition、E Current JPY、I Recommendation、N Shipping Date）。**このURLは返信案に書かない。** 上の「価格表のURL」（お客様に送る用）とは別に扱う。
 
 ## 価格表の配布
 
-通常（価格表を送ってよい）
+停止中（2026-12-04 鈴木さん確認。価格表はメンテナンス中として出さない）
 
-相場が大きく動いて鈴木さんが価格表を止めているあいだは、上の行を「停止中」に書き換える。停止中は、価格表の代わりに商品名・数量・国を聞く返信案になる。
+相場が大きく動いて鈴木さんが価格表を止めているあいだは、上の行を「停止中」に書き換える。停止中は、価格表の代わりに商品名・数量・国を聞く返信案になる（`types.md` の N-2 の「価格表を止めているとき」の文）。再開したら「通常（価格表を送ってよい）」に戻す。
 
 ## 鈴木さんから確認が取れた項目
 
@@ -50,13 +50,15 @@ https://docs.google.com/spreadsheets/d/1ETVWftkDtOsi6QWjchG3VvTzeLf6kV12efx7k4JM
 - 2026-12-02：まとめ買いの値引きは「数量によって変わる」とだけ答える。明確な決めは無く、「50万円以上」とは案内しない（rules.md、types.md の H-1）
 - 2026-12-02：バラのパックは原則在庫しない。仕入先の在庫次第（rules.md、types.md の H-3）
 - 2026-12-02：references を聞かれたら、まず意味を聞き返す。ほかの取引先の紹介なら断る（rules.md、types.md の H-10）
+- 2026-12-04：価格表を求められたら、「価格表はメンテナンス中のため出せない」「欲しい商品があれば価格を提示するので教えてほしい」と返す（価格表の配布は停止中。types.md の N-2。新規も既存も同じ）
+- 2026-12-08：価格表で確かめられる商品は、価格表をもとに値段を案内する。E 列 Current JPY の今日の値を写す（堤さん確認。rules.md、types.md の P-1）
+- 2026-12-09：休眠のお客様への提案DMを「購入実績ありA」「購入実績ありB」「購入実績なしA」「購入実績なしB」の4つに分け、文面を「DM返信パターン集（261209改訂版）」のものに変えた。12-08 までに送った分は旧区分（F-5A・F-5B・F-5C）のまま（堤さん指示。types.md のF-5）
 
 ## 鈴木さんに確認中の項目（確定するまで返信に使わない。該当したら「鈴木さんに回す」）
 
 - 予約品は全額前払いで、手付金は受けないか
 - DHL・FedEx・EMSで送れる国の一覧
 - 「DHLの方が安いが日数がかかる」と案内してよいか
-- 価格表に載っている商品の値段を、そのまま答えてよいか。最初に出す金額は価格表のどれか
 - 関税がかかる国（米国など）への伝え方（総額で出すか、別建てか）
 - すぐ答えられる商品と、仕入先への確認が要る商品の見分け方
 - オーストラリア・EMSで届くまでの日数
