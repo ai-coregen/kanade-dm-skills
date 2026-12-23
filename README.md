@@ -6,7 +6,7 @@ Play First（Instagram tcg_shop_kanade／Facebookページ Tcgshop-kanade）のD
 
 | フォルダ・ファイル | 何をするか | 使う人 | 今の版 |
 |---|---|---|---|
-| `kanade-dm-reply/` | 届いたDMに返信案を作り、送ったあとDM対応表に記録する | DM担当者（Claude Code） | v0.21 |
+| `kanade-dm-reply/` | 届いたDMに返信案を作り、送ったあとDM対応表に記録する | DM担当者（Claude Code） | v0.23 |
 | `kanade-alert-daily/` `kanade-alert-quote7/` `kanade-alert-monthly/` | 未返信・見積の追いかけ・休眠のお客様を知らせる | DM担当者のMuse | v1.5 |
 | `kanade-suzuki-daily/` | 鈴木さんの確認待ちを知らせ、鈴木さんの対応を表に書く | 鈴木さんのMuse | v1.2 |
 | `kanade-alert-README.md` `kanade-alert-START_HERE.md` `kanade-suzuki-README.md` | Museに入れるときの使い方 | 入れる人 | — |
@@ -35,8 +35,13 @@ Play First（Instagram tcg_shop_kanade／Facebookページ Tcgshop-kanade）のD
 
 ## 最新版を使うとき
 
-- **Claude Codeで使う人：** 「kanade-dm-skills を最新にして、DM返信スキルを入れ直して」と頼む。使う人の名前（`settings.local.md`）は自分のパソコンに残る
+- **Claude Codeで使う人：** 「kanade-dm-skills を最新にして、DM返信スキルを入れ直して」と頼む。個人設定を端末内で引き継ぎ、[導入手順](kanade-dm-reply/README.md)で各表の接続先と記録方法を確認する
 - **Museに入れるとき：** Driveに置いたZIPを渡す。設定（`config.json`）と定期実行は今のまま残すよう伝える
+
+### v0.23への切り替え時の注意
+
+- 通知スキルの動作は従来のままです。旧通知の見積追いかけや購入実績別の休眠案内は使わず、[返信スキルの手順](kanade-dm-reply/README.md)を優先してください。
+- 通知用の `config.json` の `sheet_url` は空欄です。導入先だけで管理者が確認した接続先を設定します。更新時は既存の端末設定を保持し、空欄のまま実行しません。設定済みファイルはGitHubに戻さないでください。
 
 ## マージする人の手順
 
@@ -55,12 +60,12 @@ Play First（Instagram tcg_shop_kanade／Facebookページ Tcgshop-kanade）のD
 - パスワード、鍵、連携の合言葉
 - 自分の名前の設定（`settings.local.md`）
 
-`kanade-dm-reply/knowledge/examples.md` には、店の過去の返信が、相手の情報を伏せた形で入っている（口調の手本）。足すときは、同じように伏せる。
+`kanade-dm-reply/knowledge/examples.md` には、架空の判断例が入っている。実際のDMや顧客情報は使わない。
 
 ## 設定の置き場所
 
 | 設定 | 置き場所 | 共有するか |
 |---|---|---|
-| DM対応表のURL、価格表のURL、鈴木さんに確認が取れた決まり | `kanade-dm-reply/knowledge/settings.md` | する |
-| 使う人の名前（堤・高江） | `kanade-dm-reply/knowledge/settings.local.md` | しない（自分のパソコンだけ） |
+| 共通の運用ルール | `kanade-dm-reply/knowledge/settings.md` | する |
+| 本人の記録名・担当区分・記録方法・各表のURL | `kanade-dm-reply/knowledge/settings.local.md` | しない（自分のパソコンだけ） |
 | Museの知らせ先・時刻 | 各スキルの `config.json` | ここには空のひな形を置く。知らせ先はMuseの中で設定する |
