@@ -17,6 +17,16 @@ SKIP_DIRS = {"__pycache__"}
 def zip_skill(name, dest):
     src = os.path.join(ROOT, name)
     with zipfile.ZipFile(dest, "w", zipfile.ZIP_DEFLATED) as z:
+        if name == "kanade-dm-reply":
+            # Only ship the shared files. Local settings and backups stay on the device.
+            for rel in ("README.md", "SKILL.md", "knowledge/examples.md",
+                        "knowledge/rules.md", "knowledge/settings.local.example.md",
+                        "knowledge/settings.md", "knowledge/sheet.md", "knowledge/types.md"):
+                path = os.path.join(src, rel)
+                if os.path.islink(path) or os.path.realpath(path) != os.path.abspath(path):
+                    raise ValueError(f"Unexpected link in {name}/{rel}")
+                z.write(path, f"{name}/{rel}")
+            return dest
         for d, dirs, files in os.walk(src):
             dirs[:] = sorted(x for x in dirs if x not in SKIP_DIRS)
             for f in sorted(files):
@@ -43,7 +53,7 @@ def main():
     suzuki = zip_skill("kanade-suzuki-daily", os.path.join(inner, "kanade-suzuki-daily_v%s.zip" % v["kanade-suzuki-daily"]))
 
     outs = []
-    p = os.path.join(DIST, "%s_DM担当者用（堤さん・高江さん）_DM返信スキル_v%s.zip" % (day, v["kanade-dm-reply"]))
+    p = os.path.join(DIST, "%s_DM担当者用_DM返信スキル_v%s.zip" % (day, v["kanade-dm-reply"]))
     with zipfile.ZipFile(p, "w", zipfile.ZIP_DEFLATED) as z:
         z.write(reply, os.path.basename(reply))
         z.write(os.path.join(ROOT, "kanade-dm-reply", "README.md"), "使い方.md")
