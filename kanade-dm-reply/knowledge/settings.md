@@ -21,7 +21,7 @@
 
 ## おすすめを読む価格表
 
-「POKÉMON」「ONE PIECE」の9行目の見出しを照合する。B Product、C condition、E Current JPY、I Recommendation、N Shipping Date。読み取り専用。顧客にはリンクを渡さない。P-1は当日確認した価格のみ。休眠の初回案内（F-5）には価格もおすすめも入れない。F-5④とF-6は文面の承認まで保留。
+「POKÉMON」「ONE PIECE」の9行目の見出しを照合する。B Product、C condition、E Current JPY、I Recommendation、N Shipping Date。読み取り専用。顧客にはリンクを渡さない。P-1は当日確認した価格のみ。休眠の初回案内（F-5）には価格もおすすめも入れない。F-5④は `types.md` の決まった文のまま使う。F-6は文面の承認まで保留。
 
 ## 価格表の配布
 
