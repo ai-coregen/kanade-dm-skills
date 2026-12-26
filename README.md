@@ -6,9 +6,9 @@ Play First（Instagram tcg_shop_kanade／Facebookページ Tcgshop-kanade）のD
 
 | フォルダ・ファイル | 何をするか | 使う人 | 今の版 |
 |---|---|---|---|
-| `kanade-dm-reply/` | 届いたDMに返信案を作り、送ったあとDM対応表に記録する | DM担当者（Claude Code） | v0.23.5 |
-| `kanade-alert-daily/` `kanade-alert-quote7/` `kanade-alert-monthly/` | 未返信・見積の状況・休眠の参考一覧を知らせる | DM担当者のMuse | v1.6 |
-| `kanade-suzuki-daily/` | 鈴木さんの確認待ちを知らせ、鈴木さんの対応を表に書く | 鈴木さんのMuse | v1.3 |
+| `kanade-dm-reply/` | 届いたDMに返信案を作り、送ったあとDM対応表に記録する | DM担当者（Claude Code） | v0.23.6 |
+| `kanade-alert-daily/` `kanade-alert-quote7/` `kanade-alert-monthly/` | 未返信・見積の状況・休眠の参考一覧を知らせる | DM担当者のMuse | v1.7 |
+| `kanade-suzuki-daily/` | 鈴木さんの確認待ちを知らせ、鈴木さんの対応を表に書く | 鈴木さんのMuse | v1.4 |
 | `kanade-alert-README.md` `kanade-alert-START_HERE.md` `kanade-suzuki-README.md` | Museに入れるときの使い方 | 入れる人 | — |
 | `tools/build_zip.py` | Museなどに渡すZIPを作る | マージする人 | — |
 | `docs/instagram-export-import.md` `tools/find_deleted_accounts.py` | InstagramのDM履歴（書き出し）をDM対応表に取り込む手順と、削除・停止されたアカウントを洗い出す道具 | 取り込む人 | — |
@@ -35,8 +35,15 @@ Play First（Instagram tcg_shop_kanade／Facebookページ Tcgshop-kanade）のD
 
 ## 最新版を使うとき
 
-- **Claude Codeで使う人：** 「kanade-dm-skills を最新にして、DM返信スキルを入れ直して」と頼む。個人設定を端末内で引き継ぎ、[導入手順](kanade-dm-reply/README.md)で各表の接続先と記録方法を確認する
-- **Museに入れるとき：** 下の最新版から役割に合うZIPを渡す。設定（`config.json`）と定期実行は今のまま残すよう伝える
+既に新版の更新ツールを入れている人は、使っているアプリで自分の担当分だけを指定してください。
+
+| 対象 | アプリに伝える一言 |
+|---|---|
+| DM返信 | DM返信スキルを最新版に更新して。個人設定は引き継いで。 |
+| 通知3本 | DM通知スキル3本を最新版に更新して。設定と定期実行はそのままにして。 |
+| 転記 | 鈴木さんの転記スキルを最新版に更新して。設定と定期実行はそのままにして。 |
+
+初回や旧版からの切り替えは、下の役割別ZIPから導入します。Pythonやファイル操作を使えない環境では、ZIPで更新します。[更新と復元の手順](update/README.md)も確認してください。外部への報告は自動送信しません。更新結果は本人が確認し、必要な場合は `KANADE` で始まる1行だけを管理者に伝えます。公開のIssueやPRには書きません。
 
 ### 配布用ZIP
 
@@ -46,7 +53,7 @@ Play First（Instagram tcg_shop_kanade／Facebookページ Tcgshop-kanade）のD
 - [担当者用の通知3本](https://github.com/ai-coregen/kanade-dm-skills/releases/latest/download/alerts.zip)
 - [鈴木さん用の確認待ちと転記](https://github.com/ai-coregen/kanade-dm-skills/releases/latest/download/suzuki-daily.zip)
 
-外側のZIPを開き、同梱の使い方を読んで、版番号の付いた内側のZIPを使います。各端末への導入は手動です。更新前に個人設定を端末内で控え、更新後に接続先・通知先・定期実行を確認してください。確認が済むまで本番処理を開始しません。
+外側のZIPを開き、同梱の使い方を読んで、版番号の付いた内側のZIPを使います。端末の更新は本人が依頼した場合だけ行います。更新前に個人設定を端末内で控え、更新後に接続先・通知先・定期実行を確認してください。確認が済むまで本番処理を開始しません。
 
 ### v0.23への切り替え時の注意
 
@@ -55,11 +62,11 @@ Play First（Instagram tcg_shop_kanade／Facebookページ Tcgshop-kanade）のD
 
 ## マージする人の手順
 
-1. 変更するスキルの版をPR内で更新し、`VERSIONS.json`、この一覧、使い方、`CHANGELOG.md` をそろえる。
+1. [共通判断](policy/README.md)は `policy/rules.json` を直し、`python3 policy/sync.py` で一括反映します。生成した変更もPRに含めます。更新ツール本体は `update/update.py` だけを直し、全スキルの版を上げます。変更するスキルの版をPR内で更新し、`VERSIONS.json`、この一覧、使い方、`CHANGELOG.md` をそろえる。
 2. 差分の個人情報と運用ルールを人が確認し、Actions の `validate` 成功後にマージする。検査は指定したルールとファイル構成を確認するもので、自由記述の個人情報や全ての矛盾は検出できません。
 3. mainでは再検査してから3つのZIPをまとめてGitHub Releasesに公開する。配布前に最新リリースのコミットとmainが一致することを確認する。失敗時はActionsのログを確認し、修正後に再実行する。端末やDriveのファイルは自動更新されません。
 
-手元ではリポジトリのルートで `python3 tests/check_rules.py` と `python3 tools/build_zip.py` を実行します。配布用は `dist/release/` の3点だけです。以前の版はReleasesの履歴から取得できます。
+手元ではリポジトリのルートで `python3 policy/sync.py --check`、`python3 tests/check_rules.py`、`python3 tools/build_zip.py`、`python3 tools/test_zip.py`、`python3 update/test_update.py`、`python3 tests/check_packages.py` を順に実行します。配布用は `dist/release/` の3点だけです。以前の版はReleasesの履歴から取得できます。
 
 ## 入れてはいけないもの
 

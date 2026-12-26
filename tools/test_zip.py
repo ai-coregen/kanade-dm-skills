@@ -28,12 +28,13 @@ class PackageTest(unittest.TestCase):
                     name = f"{skill}_v{version}.zip"
                     expected.append(name)
                     with ZipFile(BytesIO(outer.read(name))) as z:
-                        self.assertEqual(len(z.namelist()), 8 if asset == "dm-reply" else 3)
+                        self.assertEqual(len(z.namelist()), 9 if asset == "dm-reply" else 4)
                         for path in z.namelist():
                             self.assertTrue(path.startswith(skill + "/"))
                             self.assertNotIn("..", Path(path).parts)
                             self.assertNotIn("settings.local.md", path)
-                            self.assertEqual(z.read(path), (ROOT / path).read_bytes())
+                            source = "update/update.py" if path == skill + "/update.py" else path
+                            self.assertEqual(z.read(path), (ROOT / source).read_bytes())
                 self.assertCountEqual(outer.namelist(), expected)
 
     def test_untrusted_files(self):
@@ -41,7 +42,7 @@ class PackageTest(unittest.TestCase):
             root = Path(tmp)
             # Only stage the shared inputs. Never copy a user's local settings.
             from build_zip import REPLY_FILES, MUSE_FILES, REPLY, ALERTS, SUZUKI
-            files = ["VERSIONS.json", "kanade-alert-README.md", "kanade-alert-START_HERE.md",
+            files = ["update/update.py", "VERSIONS.json", "kanade-alert-README.md", "kanade-alert-START_HERE.md",
                      "kanade-suzuki-README.md"]
             files.extend(f"{REPLY}/{name}" for name in REPLY_FILES)
             files.extend(f"{skill}/{name}" for skill in (*ALERTS, SUZUKI) for name in MUSE_FILES)

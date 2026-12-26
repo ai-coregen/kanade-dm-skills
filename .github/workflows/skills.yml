@@ -18,11 +18,14 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
+      - run: python3 policy/sync.py --check
       - run: python3 tests/check_rules.py
       - run: python3 tools/build_zip.py
         env:
           TZ: Asia/Tokyo
       - run: python3 tools/test_zip.py
+      - run: python3 update/test_update.py
+      - run: python3 tests/check_packages.py
       - id: upload
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
