@@ -25,7 +25,7 @@ def check(docs, versions):
         version = versions[ALERT if name in ALERTS else name]
         skill = f"{name}/SKILL.md"
         sheet = f"{name}/{'knowledge' if name == DM else 'references'}/sheet.md"
-        require(sheet, ROUTING, "担当確認")
+        require(sheet, ROUTING, "担当確認", "担当履歴との矛盾", "前回担当が対応する", "前回担当が不明")
         if name not in ALERTS:
             require(skill, ROUTING, "担当確認")
         else:
@@ -40,12 +40,15 @@ def check(docs, versions):
     if not docs[f"{DM}/README.md"].splitlines()[0].endswith(f" v{versions[DM]}"):
         errors.append(f"{DM}/README.md: 版が一致しません")
 
-    require(ENTRY, "④は候補・下書き・送信に使わない", "3日（72時間）以上")
-    require(TYPES, "F-5④` は使用停止", "実送付から **3日（72時間）以上**",
-            "廃止済み。作成せず、過去の記録をそのまま残す。")
-    require(f"{DM}/knowledge/rules.md", "価格表の実送付から3日（72時間）以上")
-    require(f"{ALERT}-quote7/SKILL.md", "2回目（F-2）は廃止", "実送付から72時間後のF-6")
-    require(f"{ALERT}-monthly/SKILL.md", "①〜③のみ")
+    # These assertions are independent of policy/sync.py. A synchronized
+    # regression must still fail even when every generated copy agrees.
+    for path in (ENTRY, TYPES, f"{DM}/knowledge/rules.md", f"{ALERT}-quote7/SKILL.md"):
+        require(path, "価格表を実際に送ってから72時間以上", "実送付日時や履歴が不明なら判定保留",
+                "7日後の初回（F-1）は保留", "14日後の2回目（F-2）は廃止済み。",
+                "作成せず、過去の記録をそのまま残す。")
+    for path in (ENTRY, TYPES, f"{ALERT}-monthly/SKILL.md"):
+        require(path, "①〜③のみ", "国名が不明なら①か②に限る",
+                "④は候補・下書き・送信に使わない", "過去の④は記録と集計に残す。")
     order = (r"^1\. \*\*店側が未返信のDM\*\*.*\n"
              r"2\. \*\*価格表の追いかけ（F-6）\*\*.*実際に送ってから72時間以上.*\n"
              r"3\. \*\*休眠DM（F-5）\*\*.*①〜③")

@@ -24,6 +24,10 @@ def shared(root, name):
         raise ValueError(f"Missing file or link: {name}")
     data = path.read_bytes()
     text = data.decode("utf-8")
+    if name == "update/update.py":
+        # The only external locations needed by the distributed updater.
+        text = text.replace("https://api.github.com/repos/{REPO}/releases/latest", "")
+        text = text.replace("https://github.com/{REPO}/releases/download/{tag}/{asset}", "")
     if re.search(r"https?://|[\w.+-]+@[\w.-]+\.\w+|-----BEGIN .*PRIVATE KEY", text, re.I):
         raise ValueError(f"Review link or private data in {name}")
     if path.name == "config.json":
@@ -53,6 +57,7 @@ def build(root=ROOT):
     versions = json.loads((root / "VERSIONS.json").read_text(encoding="utf-8"))
     dist = root / "dist"
     day = datetime.date.today().isoformat()
+    updater = shared(root, "update/update.py")
     outputs = {}
     for key, skills, title, asset, guide in (
         (REPLY, [REPLY], "DM担当者用_DM返信スキル", "dm-reply", REPLY + "/README.md"),
@@ -69,7 +74,9 @@ def build(root=ROOT):
             files = REPLY_FILES if skill == REPLY else MUSE_FILES
             names = [f"{skill}/{rel}" for rel in files]
             filename = f"{skill}_v{version}.zip"
-            entries[filename] = archive({name: shared(root, name) for name in names})
+            payload = {name: shared(root, name) for name in names}
+            payload[f"{skill}/update.py"] = updater
+            entries[filename] = archive(payload)
             outputs[dist / "_inner" / filename] = entries[filename]
         package = archive(entries)
         outputs[dist / f"{day}_{title}_v{version}.zip"] = package
