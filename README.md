@@ -8,7 +8,7 @@ Play First（Instagram tcg_shop_kanade／Facebookページ Tcgshop-kanade）のD
 |---|---|---|---|
 | `kanade-dm-reply/` | 届いたDMに返信案を作り、送ったあとDM対応表に記録する | DM担当者（Claude Code） | v0.23.5 |
 | `kanade-alert-daily/` `kanade-alert-quote7/` `kanade-alert-monthly/` | 未返信・見積の状況・休眠の参考一覧を知らせる | DM担当者のMuse | v1.6 |
-| `kanade-suzuki-daily/` | 鈴木さんの確認待ちを知らせ、鈴木さんの対応を表に書く | 鈴木さんのMuse | v1.2 |
+| `kanade-suzuki-daily/` | 鈴木さんの確認待ちを知らせ、鈴木さんの対応を表に書く | 鈴木さんのMuse | v1.3 |
 | `kanade-alert-README.md` `kanade-alert-START_HERE.md` `kanade-suzuki-README.md` | Museに入れるときの使い方 | 入れる人 | — |
 | `tools/build_zip.py` | Museなどに渡すZIPを作る | マージする人 | — |
 | `docs/instagram-export-import.md` `tools/find_deleted_accounts.py` | InstagramのDM履歴（書き出し）をDM対応表に取り込む手順と、削除・停止されたアカウントを洗い出す道具 | 取り込む人 | — |
@@ -36,7 +36,17 @@ Play First（Instagram tcg_shop_kanade／Facebookページ Tcgshop-kanade）のD
 ## 最新版を使うとき
 
 - **Claude Codeで使う人：** 「kanade-dm-skills を最新にして、DM返信スキルを入れ直して」と頼む。個人設定を端末内で引き継ぎ、[導入手順](kanade-dm-reply/README.md)で各表の接続先と記録方法を確認する
-- **Museに入れるとき：** Driveに置いたZIPを渡す。設定（`config.json`）と定期実行は今のまま残すよう伝える
+- **Museに入れるとき：** 下の最新版から役割に合うZIPを渡す。設定（`config.json`）と定期実行は今のまま残すよう伝える
+
+### 配布用ZIP
+
+[最新版と対象コミットを確認](https://github.com/ai-coregen/kanade-dm-skills/releases/latest)。公開前は前回の版が表示されます。初回の公開まではリンクは使えません。
+
+- [DM返信](https://github.com/ai-coregen/kanade-dm-skills/releases/latest/download/dm-reply.zip)
+- [担当者用の通知3本](https://github.com/ai-coregen/kanade-dm-skills/releases/latest/download/alerts.zip)
+- [鈴木さん用の確認待ちと転記](https://github.com/ai-coregen/kanade-dm-skills/releases/latest/download/suzuki-daily.zip)
+
+外側のZIPを開き、同梱の使い方を読んで、版番号の付いた内側のZIPを使います。各端末への導入は手動です。更新前に個人設定を端末内で控え、更新後に接続先・通知先・定期実行を確認してください。確認が済むまで本番処理を開始しません。
 
 ### v0.23への切り替え時の注意
 
@@ -45,12 +55,11 @@ Play First（Instagram tcg_shop_kanade／Facebookページ Tcgshop-kanade）のD
 
 ## マージする人の手順
 
-1. プルリクエストの中身を読む（説明欄・変更・試した結果）
-2. 問題なければマージする
-3. `VERSIONS.json` の番号を上げ、`CHANGELOG.md` と、そのスキルの使い方の「版」に1行足す
-4. `python tools/build_zip.py` でZIPを作る（`dist/` にできる）
-5. ZIPをDriveのフォルダに置き、古い版を片づける
-6. グループに「v○○を正本にしました。変更はこの○点」と流す
+1. 変更するスキルの版をPR内で更新し、`VERSIONS.json`、この一覧、使い方、`CHANGELOG.md` をそろえる。
+2. 差分の個人情報と運用ルールを人が確認し、Actions の `validate` 成功後にマージする。検査は指定したルールとファイル構成を確認するもので、自由記述の個人情報や全ての矛盾は検出できません。
+3. mainでは再検査してから3つのZIPをまとめてGitHub Releasesに公開する。配布前に最新リリースのコミットとmainが一致することを確認する。失敗時はActionsのログを確認し、修正後に再実行する。端末やDriveのファイルは自動更新されません。
+
+手元ではリポジトリのルートで `python3 tests/check_rules.py` と `python3 tools/build_zip.py` を実行します。配布用は `dist/release/` の3点だけです。以前の版はReleasesの履歴から取得できます。
 
 ## 入れてはいけないもの
 
