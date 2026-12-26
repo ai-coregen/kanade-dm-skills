@@ -6,8 +6,8 @@ Play First（Instagram tcg_shop_kanade／Facebookページ Tcgshop-kanade）のD
 
 | フォルダ・ファイル | 何をするか | 使う人 | 今の版 |
 |---|---|---|---|
-| `kanade-dm-reply/` | 届いたDMに返信案を作り、送ったあとDM対応表に記録する | DM担当者（Claude Code） | v0.23.4 |
-| `kanade-alert-daily/` `kanade-alert-quote7/` `kanade-alert-monthly/` | 未返信・見積の追いかけ・休眠のお客様を知らせる | DM担当者のMuse | v1.5 |
+| `kanade-dm-reply/` | 届いたDMに返信案を作り、送ったあとDM対応表に記録する | DM担当者（Claude Code） | v0.23.5 |
+| `kanade-alert-daily/` `kanade-alert-quote7/` `kanade-alert-monthly/` | 未返信・見積の状況・休眠の参考一覧を知らせる | DM担当者のMuse | v1.6 |
 | `kanade-suzuki-daily/` | 鈴木さんの確認待ちを知らせ、鈴木さんの対応を表に書く | 鈴木さんのMuse | v1.2 |
 | `kanade-alert-README.md` `kanade-alert-START_HERE.md` `kanade-suzuki-README.md` | Museに入れるときの使い方 | 入れる人 | — |
 | `tools/build_zip.py` | Museなどに渡すZIPを作る | マージする人 | — |
@@ -40,7 +40,7 @@ Play First（Instagram tcg_shop_kanade／Facebookページ Tcgshop-kanade）のD
 
 ### v0.23への切り替え時の注意
 
-- 通知スキルの動作は従来のままです。旧通知の見積追いかけや購入実績別の休眠案内は使わず、[返信スキルの手順](kanade-dm-reply/README.md)を優先してください。
+- 通知は社内の確認用です。旧通知の見積追いかけや購入実績別の休眠案内は使わず、[返信スキルの手順](kanade-dm-reply/README.md)を優先してください。
 - 通知用の `config.json` の `sheet_url` は空欄です。導入先だけで管理者が確認した接続先を設定します。更新時は既存の端末設定を保持し、空欄のまま実行しません。設定済みファイルはGitHubに戻さないでください。
 
 ## マージする人の手順
