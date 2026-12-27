@@ -1,4 +1,5 @@
 """Exercise the actual built packages on isolated installations without networking."""
+import runpy
 import sys
 from pathlib import Path
 from tempfile import TemporaryDirectory
@@ -41,3 +42,4 @@ def check(group, asset, names):
 if __name__ == "__main__":
     for key, (filename, folders) in update.GROUPS.items():
         check(key, filename, folders)
+    runpy.run_path(str(ROOT / "tests/check_daily.py"))
